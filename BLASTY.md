@@ -1,5 +1,5 @@
-Very Basic Tutorials for heuristic and probabilistic homology searches.
-BLAST+
+****Very Basic Tutorials for heuristic and probabilistic homology searches.****
+****BLAST+****
 
 1) Create a BLAST database for your search. This command will generate additional files needed for a BLAST search.
 
@@ -26,14 +26,17 @@ exonerate-2.2.0-x86_64/bin/exonerate -t <target.fasta> -q <query.fasta> -m <mode
 
 **HMMER tutorial (peptide query against MSA)**
 
-1. 1) Build an HMM profile from MSA
-1. hmmer-3.1b1-linux-intel-x86_64/binaries/hmmbuild <outputname.hmm> <MSA.fasta>
+1) Build an HMM profile from MSA
 
-1. 2) Compress it
-1. hmmer-3.1b1-linux-intel-x86_64/binaries/hmmpress <outputname.hmm>
+`hmmer-3.1b1-linux-intel-x86_64/binaries/hmmbuild <outputname.hmm> <MSA.fasta>`
 
-1. 3) HMMER search
-1. hmmer-3.1b1-linux-intel-x86_64/binaries/hmmscan -o <unusedoutput.out> --tblout <final.hits> -E 1e-100 <outputname.hmm> <query.fasta>
+2) Compress it
+
+`hmmer-3.1b1-linux-intel-x86_64/binaries/hmmpress <outputname.hmm>`
+
+3) HMMER search
+
+`hmmer-3.1b1-linux-intel-x86_64/binaries/hmmscan -o <unusedoutput.out> --tblout <final.hits> -E 1e-100 <outputname.hmm> <query.fasta>`
 
 Protein
 hmmsearch Search a protein profile HMM against a protein sequence database.
