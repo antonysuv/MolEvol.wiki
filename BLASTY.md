@@ -19,10 +19,11 @@ Nucleotide 6-frame translation-nucleotide 6-frame translation (tblastx)
 Protein-nucleotide 6-frame translation (tblastn)
 Large numbers of query sequences (megablast)
 
-Exonerate tutorial
+**Exonerate tutorial**
 
 With this simple command you can get results :) Make sure that you specify an alignment model (e.g. protein2dna) depending on your query-target type. There are many more arguments out there, check the man page.
-exonerate-2.2.0-x86_64/bin/exonerate -t <target.fasta> -q <query.fasta> -m <model> -n <integer> --showalignment 0 -V 0 --showvulgar 0 > <exonerate.out>
+
+`exonerate-2.2.0-x86_64/bin/exonerate -t <target.fasta> -q <query.fasta> -m <model> -n <integer> --showalignment 0 -V 0 --showvulgar 0 > <exonerate.out>`
 
 **HMMER tutorial (peptide query against MSA)**
 
@@ -39,7 +40,7 @@ exonerate-2.2.0-x86_64/bin/exonerate -t <target.fasta> -q <query.fasta> -m <mode
 `hmmer-3.1b1-linux-intel-x86_64/binaries/hmmscan -o <unusedoutput.out> --tblout <final.hits> -E 1e-100 <outputname.hmm> <query.fasta>`
 
 Protein
-hmmsearch Search a protein profile HMM against a protein sequence database.
-hmmscan Search a protein sequence against a protein profile HMM database.
+* hmmsearch Search a protein profile HMM against a protein sequence database.
+* hmmscan Search a protein sequence against a protein profile HMM database.
 DNA
-nhmmscan Search a DNA sequence against a DNA profile HMM database.
+* nhmmscan Search a DNA sequence against a DNA profile HMM database.
