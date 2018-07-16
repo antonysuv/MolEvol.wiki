@@ -1,5 +1,6 @@
 ****Very Basic Tutorials for heuristic and probabilistic homology searches.****
-****BLAST+****
+
+****[BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi)****
 
 1) Create a BLAST database for your search. This command will generate additional files needed for a BLAST search.
 
