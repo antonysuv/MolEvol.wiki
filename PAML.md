@@ -73,7 +73,7 @@ Notes:
 * PAML models are nested.
 
 **4) Run PAML**
-* ./codeml <configuration file> > <out>
+* ./codeml '<configuration file>' > '<out>'
 
 Output parameter description
 * t - time or branch length measured as the expected number of nt substitutions per codon
