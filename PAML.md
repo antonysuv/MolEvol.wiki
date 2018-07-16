@@ -1,9 +1,9 @@
 **Running PAML**
-**1) Prepare codon alignment**
-In seaview
-How to import an additional aligner:
-Align -> Alignment options -> Add external options -> Select external method (path to an aligner executable file)
-Arguments %f.pir <arguments> > %f.out
+> **1) Prepare codon alignment**
+> In seaview
+> How to import an additional aligner:
+> Align -> Alignment options -> Add external options -> Select external method (path to an aligner executable file)
+> Arguments %f.pir <arguments> > %f.out
 
 Codon alignment:
 Props -> Check View as protein -> Align -> Uncheck View as protein
