@@ -26,7 +26,7 @@ With this simple command you can get results :) Make sure that you specify an al
 
 `exonerate-2.2.0-x86_64/bin/exonerate -t <target.fasta> -q <query.fasta> -m <model> -n <integer> --showalignment 0 -V 0 --showvulgar 0 > <exonerate.out>`
 
-**HMMER tutorial (peptide query against MSA)**
+**[HMMER](http://hmmer.org) (peptide query against MSA)**
 
 1) Build an HMM profile from MSA
 
