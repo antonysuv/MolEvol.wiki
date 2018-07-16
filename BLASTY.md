@@ -42,5 +42,6 @@ With this simple command you can get results :) Make sure that you specify an al
 Protein
 * hmmsearch Search a protein profile HMM against a protein sequence database.
 * hmmscan Search a protein sequence against a protein profile HMM database.
+
 DNA
 * nhmmscan Search a DNA sequence against a DNA profile HMM database.
