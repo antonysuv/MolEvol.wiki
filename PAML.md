@@ -45,7 +45,7 @@ Fasta headers/sequence IDs must not be long !!!
 
 Model specifications:
 
-Site models
+_Site models_
 * model = 0 for all site models
 * M0 (one ratio) NSsites = 0 
 * M1a (neutral) NSsites = 1
@@ -58,11 +58,11 @@ Site models
 * M1a vs. M2a df = 2
 * M7 vs. M8 df = 2
 
-Branch models (you have to mark branches that you want to test for positive selection)
+_Branch models_ (you have to mark branches that you want to test for positive selection)
 * Free-ratios model: model = 1 NSsites = 0
 * Branch model: model = 2 NSsites = 0
 
-Site-Branch models (you have to mark branches that you want to test for positive selection)
+_Site-Branch models_ (you have to mark branches that you want to test for positive selection)
 * Null model: model = 2 NSsites = 2 fix_omega = 1 omega = 1
 * A model: model = 2 NSsites = 2 fix_omega = 0 omega = 0.6
 
@@ -75,7 +75,7 @@ Notes:
 **4) Run PAML**
 * ./codeml <configuration file> > <out>
 
-Parameter description
+Output parameter description
 * t - time or branch length measured as the expected number of nt substitutions per codon
 * N - number of nonsynonymous sites
 * S - number of synonymous sites
