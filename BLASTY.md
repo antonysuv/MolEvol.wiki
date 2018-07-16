@@ -20,7 +20,7 @@ Nucleotide 6-frame translation-nucleotide 6-frame translation (tblastx)
 Protein-nucleotide 6-frame translation (tblastn)
 Large numbers of query sequences (megablast)
 
-**Exonerate tutorial**
+**[Exonerate](https://www.ebi.ac.uk/about/vertebrate-genomics/software/exonerate)**
 
 With this simple command you can get results :) Make sure that you specify an alignment model (e.g. protein2dna) depending on your query-target type. There are many more arguments out there, check the man page.
 
