@@ -2,7 +2,7 @@ Very Basic Tutorials for heuristic and probabilistic homology searches.
 BLAST+
 
 1) Create a BLAST database for your search. This command will generate additional files needed for a BLAST search.
-ncbi-blast-2.2.30+/bin/makeblastdb -in <database.fasta> -dbtype <prot | nucl | String>
+`ncbi-blast-2.2.30+/bin/makeblastdb -in database.fasta -dbtype prot | nucl | String`
 
 2) Perform search. Make sure that your BLAST program match your query-target type.
 ncbi-blast-2.2.30+/bin/blastp -query <query.fasta> -db <database.fasta> -outfmt 6 -evalue 1E-100
