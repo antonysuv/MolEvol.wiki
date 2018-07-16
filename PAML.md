@@ -70,7 +70,7 @@ Notes:
 * Try different starting values of omega and/or kappa to make sure that your models converge and you Log-Likelihood scores improve. Keep in mind that LogL= -100 is better than LogL= -119.
 * LRT statistic: D = -2ln(likelihood of H0) + 2ln(likelihood of H1)
 * Your Null model (H0) always has worse or the same LogL score than Alternative (H1) models. If D statistic < 0, check convergence of your models. Try different starting values.
-*PAML models are nested.
+* PAML models are nested.
 
 **4) Run PAML**
 * ./codeml <configuration file> > <out>
