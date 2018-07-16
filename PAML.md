@@ -44,42 +44,43 @@ Fasta headers/sequence IDs must not be long !!!
 * method = 1
 
 Model specifications:
+
 Site models
-model = 0 for all site models
-M0 (one ratio) NSsites = 0 
-M1a (neutral) NSsites = 1
-M2a (selection) NSsites = 2
-M3 (discrete) NSsites = 3
-M7 (beta) NSsites = 7
-M8 (beta&omega) NSsites = 8
-LRT test comparisons (df - degrees of freedom):
-M0 vs. M3 df = 4
-M1a vs. M2a df = 2
-M7 vs. M8 df = 2
+* model = 0 for all site models
+* M0 (one ratio) NSsites = 0 
+* M1a (neutral) NSsites = 1
+* M2a (selection) NSsites = 2
+* M3 (discrete) NSsites = 3
+* M7 (beta) NSsites = 7
+* M8 (beta&omega) NSsites = 8
+* LRT test comparisons (df - degrees of freedom):
+* M0 vs. M3 df = 4
+* M1a vs. M2a df = 2
+* M7 vs. M8 df = 2
 
 Branch models (you have to mark branches that you want to test for positive selection)
-Free-ratios model: model = 1 NSsites = 0
-Branch model: model = 2 NSsites = 0
+* Free-ratios model: model = 1 NSsites = 0
+* Branch model: model = 2 NSsites = 0
 
 Site-Branch models (you have to mark branches that you want to test for positive selection)
-Null model: model = 2 NSsites = 2 fix_omega = 1 omega = 1
-A model: model = 2 NSsites = 2 fix_omega = 0 omega = 0.6
+* Null model: model = 2 NSsites = 2 fix_omega = 1 omega = 1
+* A model: model = 2 NSsites = 2 fix_omega = 0 omega = 0.6
 
 Notes:
-Try different starting values of omega and/or kappa to make sure that your models converge and you Log-Likelihood scores improve. Keep in mind that LogL= -100 is better that LogL= -119.
-LRT statistic: D = -2ln(likelihood of H0) + 2ln(likelihood of H1)
-Your Null model (H0) always has worse or the same LogL score than Alternative (H1) models. If D statistic < 0, check convergence of your models. Try different starting values.
-PAML models are nested.
+* Try different starting values of omega and/or kappa to make sure that your models converge and you Log-Likelihood scores improve. Keep in mind that LogL= -100 is better than LogL= -119.
+* LRT statistic: D = -2ln(likelihood of H0) + 2ln(likelihood of H1)
+* Your Null model (H0) always has worse or the same LogL score than Alternative (H1) models. If D statistic < 0, check convergence of your models. Try different starting values.
+*PAML models are nested.
 
 **4) Run PAML**
-./codeml <configuration file> > <out>
+* ./codeml <configuration file> > <out>
 
 Parameter description
-t - time or branch length measured as the expected number of nt substitutions per codon
-N - number of nonsynonymous sites
-S - number of synonymous sites
-dN - number of nonsynonymous substitutions per nonsynonymous site
-dS - number of synonymous substitutions per synonymous site
-dN/dS - omega
-N*dN - number of nonsynonymous substitutions
-S*dS - number of synonymous substitutions
+* t - time or branch length measured as the expected number of nt substitutions per codon
+* N - number of nonsynonymous sites
+* S - number of synonymous sites
+* dN - number of nonsynonymous substitutions per nonsynonymous site
+* dS - number of synonymous substitutions per synonymous site
+* dN/dS - omega
+* N*dN - number of nonsynonymous substitutions
+* S*dS - number of synonymous substitutions
