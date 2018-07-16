@@ -5,13 +5,11 @@
 In seaview
 
 How to import an additional aligner:
-
-Align -> Alignment options -> Add external options -> Select external method (path to an aligner executable file)
-
-Arguments %f.pir <arguments> > %f.out
+* Align -> Alignment options -> Add external options -> Select external method (path to an aligner executable file)
+* Arguments %f.pir <arguments> > %f.out
 
 Codon alignment:
-Props -> Check View as protein -> Align -> Uncheck View as protein
+* Props -> Check View as protein -> Align -> Uncheck View as protein
 
 **2) Generate tree**
 Make sure that species names of alignment EXACTLY correspond to tree leaves. Tree must be in a proper newick format with the ; after the last round bracket. Bootstraps must be removed.
