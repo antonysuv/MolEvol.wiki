@@ -24,8 +24,7 @@ Fasta headers/sequence IDs must not be long !!!
 * outfile = OutPAML.odo_ep_molusk_allopsin.aln.fasta.tree_bl.tre * main result file name
 * noisy = 9 * 0,1,2,3,9: how much rubbish on the screen
 * verbose = 1 * 1: detailed output, 0: concise output
-* runmode = 0 * 0: user tree; 1: semi-automatic; 2: automatic; 3: StepwiseAddition; (4,5):PerturbationNNI; -2: 
-* pairwise
+* runmode = 0 * 0: user tree; 1: semi-automatic; 2: automatic; 3: StepwiseAddition; (4,5):PerturbationNNI; -2: pairwise
 * seqtype = 1 * 1:codons; 2:AAs; 3:codons-->AAs
 * CodonFreq = 2 * 0:1/61 each, 1:F1X4, 2:F3X4, 3:codon table
 * clock = 0 * 0: no clock, unrooted tree, 1: clock, rooted tree
