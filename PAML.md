@@ -58,7 +58,7 @@ _Site models_
 * M1a vs. M2a df = 2
 * M7 vs. M8 df = 2
 
-U+1F410;_Branch models_ (you have to mark branches that you want to test for positive selection)
+&#x1F410;_Branch models_ (you have to mark branches that you want to test for positive selection)
 * Free-ratios model: model = 1 NSsites = 0
 * Branch model: model = 2 NSsites = 0
 
