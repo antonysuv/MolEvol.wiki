@@ -8,7 +8,7 @@
 
 2) Perform search. Make sure that your BLAST program match your query-target type.
 
-'ncbi-blast-2.2.30+/bin/blastp -query query.fasta -db database.fasta -outfmt 6 -evalue 1E-100`
+`ncbi-blast-2.2.30+/bin/blastp -query query.fasta -db database.fasta -outfmt 6 -evalue 1E-100`
 
 List of BLAST-family programs
 query-target(or database) (program)
