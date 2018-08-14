@@ -11,7 +11,7 @@
    
 ((A,B)C); 
 
-**2) Prepare control file**
+**2) Prepare control file mcmctree.ctl**
 * seed = -1
 * seqfile = examples/DatingSoftBound/mtCDNApri123.txt
 * treefile = examples/DatingSoftBound/mtCDNApri.trees
@@ -37,7 +37,7 @@
 * nsample = 20000
 
 **3) MCMCTREE approximate likelihood dating steps**
-1. Create a new folder called "my_hessian", and copy the tree, alignment and control files into this folder
+1. Create a new directory called "my_hessian", and copy the tree, alignment and control files into this directory. Change mcmctree.ctl:
 
    &#x1F53A; usedata = 3    * 0: no data; 1:seq; 2:approximation; 3:out.BV (in.BV)
 
@@ -45,4 +45,8 @@
 
    `mcmctree mcmctree.ctl`
 
-3. Create a new folder called "my_approx01". Copy the tree, alignment, control and out.BV files into this folder
+3. Create a new directory called "my_approx01". Copy the tree, alignment, control and out.BV files into this directory. Go to this directory
+
+4. Rename file "out.BV" as "in.BV"
+5. Change mcmctree.ctl:
+   &#x1F53A; usedata = 2    * 0: no data; 1:seq; 2:approximation; 3:out.BV (in.BV)
