@@ -76,11 +76,11 @@ Notes:
 * ./codeml configuration_file > out
 
 Output parameter description
-* t - time or branch length measured as the expected number of nt substitutions per codon
-* N - number of nonsynonymous sites
-* S - number of synonymous sites
-* dN - number of nonsynonymous substitutions per nonsynonymous site
-* dS - number of synonymous substitutions per synonymous site
-* dN/dS - omega
-* N*dN - number of nonsynonymous substitutions
-* S*dS - number of synonymous substitutions
+* t : time or branch length measured as the expected number of nt substitutions per codon
+* N : number of nonsynonymous sites
+* S : number of synonymous sites
+* dN : number of nonsynonymous substitutions per nonsynonymous site
+* dS : number of synonymous substitutions per synonymous site
+* dN/dS : omega
+* N*dN : number of nonsynonymous substitutions
+* S*dS : number of synonymous substitutions
