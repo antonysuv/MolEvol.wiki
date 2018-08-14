@@ -41,4 +41,4 @@
 
 * Run 
 
-`mcmctree mcmctree.ctl`
+  `mcmctree mcmctree.ctl`
