@@ -49,4 +49,5 @@
 
 4. Rename file "out.BV" as "in.BV"
 5. Change mcmctree.ctl:
+
    &#x1F53A; usedata = 2    * 0: no data; 1:seq; 2:approximation; 3:out.BV (in.BV)
