@@ -1,6 +1,2 @@
-Running PAML Fossil Dating
+**Running PAML Fossil Dating**
 
-```diff
-+ this will be highlighted in green
-! this will be highlighted in red
-```
