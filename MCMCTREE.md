@@ -39,7 +39,7 @@
 **3) MCMCTREE approximate likelihood dating steps**
 1. Create a new folder called "my_hessian", and copy the tree, alignment and control files into this folder
 
-&#x1F53A;   usedata = 3    * 0: no data; 1:seq; 2:approximation; 3:out.BV (in.BV)
+   &#x1F53A; usedata = 3    * 0: no data; 1:seq; 2:approximation; 3:out.BV (in.BV)
 
 2. Run command. It will produce an input file, called out.BV for the next step 
 
