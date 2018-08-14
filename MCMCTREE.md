@@ -1,6 +1,6 @@
 **Running PAML Fossil Dating**
 
-(&#x1F53A): control file option change
+(&#x1F53A;): control file option change
 
 **1) Prepare alignment and tree**
 * Alignment IDs MUST correspond EXACTLY to Tree IDs
