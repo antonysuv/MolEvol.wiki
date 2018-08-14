@@ -34,8 +34,7 @@
 * sampfreq = 2
 * nsample = 20000
 
-*** Note: Make your window wider (100 columns) before running the program.
-
+**3) MCMCTREE approximate likelihood dating steps*
 * Create a new folder called "Hessian", and copy the tree, alignment and control files into this folder
 
   usedata = 3    * 0: no data; 1:seq; 2:approximation; 3:out.BV (in.BV)
