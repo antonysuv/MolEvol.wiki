@@ -9,8 +9,8 @@
    
 ((A,B)C); 
 
-*Create a new folder called “Hessian”, and copy the tree, alignment and control files into this folder
+**Create a new folder called “Hessian”, and copy the tree, alignment and control files into this folder
 
 usedata = 3    * 0: no data; 1:seq; 2:approximation; 3:out.BV (in.BV)
 
-*Run mcmctree mcmctree.ctl
+**Run mcmctree mcmctree.ctl
