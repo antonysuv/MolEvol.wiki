@@ -43,6 +43,6 @@
 
 2. Run command. It will produce an input file, called out.BV for the next step 
 
-  `mcmctree mcmctree.ctl`
+   `mcmctree mcmctree.ctl`
 
 3. Create a new folder called "my_approx01". Copy the tree, alignment, control and out.BV files into this folder
