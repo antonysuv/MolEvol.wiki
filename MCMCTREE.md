@@ -1,5 +1,5 @@
 **Running PAML Fossil Dating**
-
+UP-POINTING RED TRIANGLE (&#x1F53A;)
 **1) Prepare alignment and tree**
 * Alignment IDs MUST correspond EXACTLY to Tree IDs
 * Alignment's only allowed characters A, C, T, G, -, N  
