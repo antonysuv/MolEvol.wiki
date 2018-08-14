@@ -9,7 +9,7 @@
    
 ((A,B)C); 
 
-**Prepare control file**
+**2) Prepare control file**
 * seed = -1
 * seqfile = examples/DatingSoftBound/mtCDNApri123.txt
 * treefile = examples/DatingSoftBound/mtCDNApri.trees
