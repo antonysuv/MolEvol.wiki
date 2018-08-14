@@ -45,7 +45,7 @@ Fasta headers/sequence IDs must not be long !!!
 
 Model specifications:
 
-_Site models_
+&#x1F409;_Site models_
 * model = 0 for all site models
 * M0 (one ratio) NSsites = 0 
 * M1a (neutral) NSsites = 1
@@ -62,7 +62,7 @@ _Site models_
 * Free-ratios model: model = 1 NSsites = 0
 * Branch model: model = 2 NSsites = 0
 
-_Site-Branch models_ (you have to mark branches that you want to test for positive selection)
+&#x1F401;_Site-Branch models_ (you have to mark branches that you want to test for positive selection)
 * Null model: model = 2 NSsites = 2 fix_omega = 1 omega = 1
 * A model: model = 2 NSsites = 2 fix_omega = 0 omega = 0.6
 
