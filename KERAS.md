@@ -1,6 +1,5 @@
 **Multilayer Perceptron**
 ```python
-# Multilayer Perceptron
 from keras.utils import plot_model
 from keras.models import Model
 from keras.layers import Input
