@@ -35,10 +35,12 @@
 * nsample = 20000
 
 **3) MCMCTREE approximate likelihood dating steps**
-1. Create a new folder called "Hessian", and copy the tree, alignment and control files into this folder
+1. Create a new folder called "my_hessian", and copy the tree, alignment and control files into this folder
 
-  usedata = 3    * 0: no data; 1:seq; 2:approximation; 3:out.BV (in.BV)
+   usedata = 3    * 0: no data; 1:seq; 2:approximation; 3:out.BV (in.BV)
 
-* Run 
+2. Run command. It will produce an input file, called out.BV for the next step 
 
   `mcmctree mcmctree.ctl`
+
+3. Create a new folder called "my_approx01". Copy the tree, alignment, control and out.BV files into this folder
