@@ -40,4 +40,5 @@
   usedata = 3    * 0: no data; 1:seq; 2:approximation; 3:out.BV (in.BV)
 
 * Run 
+
 `mcmctree mcmctree.ctl`
