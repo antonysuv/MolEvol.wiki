@@ -6,7 +6,8 @@
 * Alignment IDs MUST correspond EXACTLY to Tree IDs
 * Alignment's only allowed characters A, C, T, G, -, N  
 * No branch lengths, no bootstraps on Tree in NEWICK format with a first line specifying number of taxa and 1
-
+* No duplicated ID
+* IDs must be short (i.e. Homo_sapiens_sapiens_TGIF_OMFG_run2_outof2 is not cool, Homo_sapiens is OK )
 3 1
    
 ((A,B)C); 
