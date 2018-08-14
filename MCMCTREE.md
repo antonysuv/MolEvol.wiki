@@ -34,8 +34,8 @@
 * sampfreq = 2
 * nsample = 20000
 
-**3) MCMCTREE approximate likelihood dating steps*
-* Create a new folder called "Hessian", and copy the tree, alignment and control files into this folder
+**3) MCMCTREE approximate likelihood dating steps**
+1. Create a new folder called "Hessian", and copy the tree, alignment and control files into this folder
 
   usedata = 3    * 0: no data; 1:seq; 2:approximation; 3:out.BV (in.BV)
 
