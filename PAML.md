@@ -73,6 +73,7 @@ Notes:
 * PAML models are nested.
 
 **4) Run PAML**
+
 `codeml configuration_file > out`
 
 Output parameter description
