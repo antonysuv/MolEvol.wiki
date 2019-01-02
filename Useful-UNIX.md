@@ -1,10 +1,11 @@
-Copy files randomly 
+**Copy files randomly **
 
 `shuf -zn8 -e *.jpg | xargs -0 cp -vt target/ `
 
-Run command in bg using screen
+**Run command in bg using screen**
 
 screen -dmSL [session name] [commands]
+
 `-d` starts a screen session and immediately detaches from it
 
 `-m` forces creating a new screen session
