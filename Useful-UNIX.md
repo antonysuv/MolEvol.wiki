@@ -4,7 +4,7 @@
 
 **Run command in bg using screen**
 
-screen -dmSL [session name] [commands]
+`screen -dmSL [session name] [commands]`
 
 `-d` starts a screen session and immediately detaches from it
 
