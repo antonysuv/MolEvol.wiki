@@ -11,7 +11,7 @@
 `ncbi-blast-2.2.30+/bin/blastp -query query.fasta -db database.fasta -outfmt 6 -evalue 1E-100`
 
 List of BLAST-family programs
-query-target(or database) (program)
+query-target(or database) (program)\n
 Nucleotide-nucleotide BLAST (blastn)
 Protein-protein BLAST (blastp)
 Position-Specific Iterative BLAST (PSI-BLAST) (blastpgp)
