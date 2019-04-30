@@ -1,4 +1,4 @@
-**Running PAML**
+# Running PAML
 
 **1) Prepare codon alignment**
 
