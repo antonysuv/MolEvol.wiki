@@ -16,6 +16,6 @@
 
 **Copy one file into multiple directories**
 
-`echo "/dir1/ /dir2/ /dir3/" | xargs -n 1 cp -v filename`
+`echo dir* | xargs -n 1 cp -v filename`
 
 
