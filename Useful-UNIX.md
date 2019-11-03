@@ -13,3 +13,7 @@
 `-S` lets you give the session a name
 
 `-L` turns on logging to ~/screenlog.0
+** Copy one file into multiple directories**
+echo "/dir1/ /dir2/ /dir3/" | xargs -n 1 cp -v filename
+
+
