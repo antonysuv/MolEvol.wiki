@@ -19,4 +19,5 @@
 `echo dir* | xargs -n 1 cp -v filename`
 
 **Interactive job using GPU**
+
 `srun -t 8:00:00 -p interact --mem=100G --ntasks=1 --cpus-per-task=1 --partition=volta-gpu --qos gpu_access --gres=gpu:1 --pty /bin/bash`
