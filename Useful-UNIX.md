@@ -2,6 +2,8 @@
 
 `shuf -zn8 -e *.jpg | xargs -0 cp -vt target/ `
 
+`-n` number of files
+
 **Run command in bg using screen**
 
 `screen -dmSL [session name] [commands]`
