@@ -31,6 +31,7 @@
 `sacct -j jobid --format=jobid,partition,alloccpus,maxrss,reqmem`
 
 **Submit a job without a submission script**
+
 'sbatch -p general -N 1 --mem 1Gb -n 1 -t 40:00:00 --job-name=my_run --output=data/logs/simfiles_%j.log --wrap="your_command"'
 
 
