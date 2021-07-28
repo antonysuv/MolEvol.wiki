@@ -1,3 +1,5 @@
+# Batch download SRA files 
+
 ```
-fastq-dump --defline-seq '@$sn[_$rn]/$ri' --split-files $(<suvorov_opsin_ids.txt)
+fastq-dump --defline-seq '@$sn[_$rn]/$ri' --split-files $(<list.txt)
 ```
