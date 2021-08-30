@@ -85,3 +85,16 @@ Output parameter description
 * dN/dS : omega
 * N*dN : number of nonsynonymous substitutions
 * S*dS : number of synonymous substitutions
+
+
+**Notes**
+Disable prompts from PAML
+```
+if you open treesub.c and find and delete the following block, codeml will not bother you with this.  ziheng
+
+
+   if (NColumnEdited) {
+      printf("\n%2d columns are converted into ??? because of stop codons\nPress Enter to continue", NColumnEdited);
+      getchar();
+   }
+```
