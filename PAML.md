@@ -87,10 +87,10 @@ Output parameter description
 * S*dS : number of synonymous substitutions
 
 
-**Notes**
+**Notes**   
 Disable prompts from PAML
 ```
-if you open treesub.c and find and delete the following block, codeml will not bother you with this.  ziheng
+if you open treesub.c and find and delete the following block, codeml will not bother you with this.
 
 
    if (NColumnEdited) {
