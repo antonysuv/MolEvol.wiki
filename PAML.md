@@ -97,4 +97,6 @@ if you open treesub.c and find and delete the following block, codeml will not b
       printf("\n%2d columns are converted into ??? because of stop codons\nPress Enter to continue", NColumnEdited);
       getchar();
    }
+
+Recompile PAML 
 ```
