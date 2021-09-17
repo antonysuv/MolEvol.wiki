@@ -63,4 +63,5 @@
  
    `print=-1`
 2) To sample from prior, change parameter `usedata` in your control file  
+
    `usedata=0`  
