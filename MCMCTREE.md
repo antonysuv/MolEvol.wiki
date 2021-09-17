@@ -57,3 +57,9 @@
 6. Run command. 
 
    `mcmctree mcmctree.ctl`
+
+**MCMCTREE tricks**
+1) To summarize multiple MCMC runs, change parameter `print` in your control file  
+ 
+`print=-1`
+ 
