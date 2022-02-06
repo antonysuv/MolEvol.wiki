@@ -5,7 +5,7 @@
 fastq-dump --defline-seq '@$sn[_$rn]/$ri' --split-files $(<list.txt)
 ```
 
-**Download genome assembly
+**Download genome assembly**
 
 ```
 esearch -db bioproject -query "PRJEB49079" | elink -target nuccore | efetch -format fasta > output.fa
