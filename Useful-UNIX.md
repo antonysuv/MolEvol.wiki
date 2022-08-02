@@ -40,6 +40,10 @@
 
 **Submit a job without a submission script**
 
-`sbatch -p general -N 1 --mem 1Gb -n 1 -t 40:00:00 --job-name=my_run --output=my_run.log --wrap="your_command"`
+`sbatch -p general -N 1 --mem 1Gb -n 1 -t 40:00:00 --job-name=my_run --output=my_run.log --wrap="your_command"` 
+
+**Split file by lines**
+
+`split -l 200000 filename`
 
 
