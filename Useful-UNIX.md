@@ -30,7 +30,7 @@
 
 **Interactive job with GPU**
 
-`srun -t 8:00:00 -p interact --partition=gpu --qos gpu_access --gres=gpu:1 --pty /bin/bash`
+`srun -t 8:00:00 -p interact --partition=gpu --mem=40G --qos gpu_access --gres=gpu:1 --pty /bin/bash`
 
 **Checking Job status**
 
