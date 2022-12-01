@@ -38,7 +38,7 @@ Fasta headers/sequence IDs must not be long !!!
 * omega = 0.1 * initial or fixed omega, for codons or codon-based AAs
 * getSE = 0 * 0: dont want them, 1: want S.E.s of estimates
 * RateAncestor = 0 * 0,1,2: rates alpha>0 or ancestral states 1 or 2
-* Small_Diff = .45e-30 * Default value.
+* Small_Diff = 1e-7 * Default value. Very small values will make PAML stuck in a local optima. 
 * cleandata = 0 * remove sites with ambiguity data 1:yes, 0:no
 * fix_blength = 0 * 0: ignore, -1: random, 1: initial, 2: fixed
 * method = 1
