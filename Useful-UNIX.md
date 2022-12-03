@@ -46,7 +46,7 @@
 
 `split -l 200000 filename`
 
-**Read file names from a text file
+**Read file names from a text file** 
 `
 while read i; do sbatch -p general -N 1 --mem 2Gb -n 1 -t 40:00:00 --job-name=my_run --output=my_run.log --wrap="conda activate r_env; ~/scripts/paml_pipeline.sh $i" ; done < GENE_LIST
 `
