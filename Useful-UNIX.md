@@ -50,3 +50,8 @@
 `
 while read i; do sbatch -p general -N 1 --mem 2Gb -n 1 -t 40:00:00 --job-name=my_run --output=my_run.log --wrap="conda activate r_env; ~/scripts/paml_pipeline.sh $i" ; done < GENE_LIST
 `
+
+**Print name of the directory within `cleaned_alns` directory that doesn't contain files that have `.MASTEROUT.out` in their names*     
+`
+find cleaned_alns -mindepth 2 -maxdepth 2 -type d '!' -exec sh -c 'ls -1 "{}"|egrep -i -q "$.MASTEROUT.out$"' ';' -print
+`
