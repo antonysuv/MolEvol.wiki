@@ -55,3 +55,8 @@ while read i; do sbatch -p general -N 1 --mem 2Gb -n 1 -t 40:00:00 --job-name=my
 `
 find cleaned_alns -mindepth 2 -maxdepth 2 -type d '!' -exec sh -c 'ls -1 "{}"|egrep -i -q "$.MASTEROUT.out$"' ';' -print
 `
+
+**Print file names that are 0 bites**
+`
+find * -size 0 -print
+`
