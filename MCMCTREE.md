@@ -59,7 +59,7 @@
    `mcmctree mcmctree.ctl`
 
 **MCMCTREE tricks**
-1) To summarize multiple MCMC runs, change parameter `print` in your control file  
+1) To summarize multiple MCMC runs (combined mcmc.txt files, don't forget to remove subsequent header lines), change parameter `print` in your control file  
  
    `print=-1`
 2) To sample from prior, change parameter `usedata` in your control file  
