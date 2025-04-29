@@ -60,3 +60,8 @@ find cleaned_alns -mindepth 2 -maxdepth 2 -type d '!' -exec sh -c 'ls -1 "{}"|eg
 `
 find * -size 0 -print
 `
+
+**To open a new VS Code window connected to the same SSH server, via a terminal command on the remote SSH server**
+`
+code .
+`
